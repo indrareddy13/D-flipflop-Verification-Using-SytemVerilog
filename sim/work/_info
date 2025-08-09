@@ -1,0 +1,137 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+!s11f vlog 2022.1_2 2022.04, Apr  2 2022
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home1/BPRN11/IRUdumula/VLSI_RN/SV_LABS/dff_project/sim
+T_opt
+!s11d dff_pkg /home1/BPRN11/IRUdumula/VLSI_RN/SV_LABS/dff_project/sim/work 1 dff_if 1 /home1/BPRN11/IRUdumula/VLSI_RN/SV_LABS/dff_project/sim/work 
+!s110 1729528758
+VT>fmg>7jWf4lBGfBFM@;?3
+04 3 4 work top fast 0
+=1-000ae431a4f1-671683b5-c57f0-1aab4
+R0
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2022.1_2;75
+vd_flip_flop
+Z3 !s110 1729528757
+!i10b 1
+!s100 mjL<FYo;AaLXg^lTEz5[U2
+I2gVoU:Uj0j><Ui33Y`21E0
+R1
+w1729525756
+8../rtl/d_flip_flop.v
+F../rtl/d_flip_flop.v
+!i122 0
+L0 1 16
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2022.1_2;75
+r1
+!s85 0
+31
+Z6 !s108 1729528757.000000
+Z7 !s107 ../test/test.sv|../env_lib/dff_env.sv|../env_lib/dff_sb.sv|../env_lib/dff_refmodel.sv|../env_lib/dff_read_mon.sv|../env_lib/dff_write_mon.sv|../env_lib/dff_write_drv.sv|../env_lib/dff_gen.sv|../env/dff_trans.sv|../env_lib/dff_if.sv|../test/top.sv|../test/dff_pkg.sv|../rtl/d_flip_flop.v|
+Z8 !s90 -work|work|../rtl/d_flip_flop.v|+incdir+../env|+incdir+../env_lib|+incdir+../test|../test/dff_pkg.sv|../test/top.sv|../env_lib/dff_if.sv|-coveropt|3|+cover=bcft|
+!i113 0
+Z9 !s102 -coveropt 3 +cover=bcft
+Z10 o-work work -coveropt 3 +cover=bcft -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 !s92 -work work +incdir+../env +incdir+../env_lib +incdir+../test -coveropt 3 +cover=bcft -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+Ydff_if
+Z12 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R3
+!i10b 1
+!s100 C>iEn74P?az6DZnkJNLg<3
+I>DcEl4m_2V>K_ZBG[9DD`0
+S1
+R1
+w1729525880
+8../env_lib/dff_if.sv
+F../env_lib/dff_if.sv
+!i122 0
+Z13 L0 1 0
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R11
+R2
+Xdff_pkg
+!s115 dff_if
+R12
+R3
+!i10b 1
+!s100 <JQ86;U<kM24AEC_1lI`X2
+IdN=^IE09bi@=2DFS_MCgM0
+S1
+R1
+w1729526614
+8../test/dff_pkg.sv
+F../test/dff_pkg.sv
+F../env/dff_trans.sv
+F../env_lib/dff_gen.sv
+F../env_lib/dff_write_drv.sv
+F../env_lib/dff_write_mon.sv
+F../env_lib/dff_read_mon.sv
+F../env_lib/dff_refmodel.sv
+F../env_lib/dff_sb.sv
+F../env_lib/dff_env.sv
+F../test/test.sv
+!i122 0
+R13
+VdN=^IE09bi@=2DFS_MCgM0
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R11
+R2
+vtop
+R12
+DXx4 work 7 dff_pkg 0 22 dN=^IE09bi@=2DFS_MCgM0
+R3
+!i10b 1
+!s100 TPF5;MM>Dc^JF[4X2iG8k2
+I2[BaV<Sofl:RF]h2fk^Bi3
+S1
+R1
+w1729528029
+8../test/top.sv
+F../test/top.sv
+!i122 0
+L0 1 42
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R11
+R2

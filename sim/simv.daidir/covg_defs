@@ -1,0 +1,112 @@
+global coverage_group 0 dff_pkg::dff_sb::mem_coverage __coverage_dff_sb.mem_coverage unused_dff_sb_mem_coverage_loop_label dff_pkg 0 1 0 0 0  ( 0 
+)
+ 1 1
+ 0 76 /home1/BPRN11/IRUdumula/VLSI_RN/SV_LABS/dff_project/sim/../env_lib/dff_sb.sv
+ 15 0 0 0 1 0 0 0 0  1
+0
+0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_4
+0
+0
+0
+64
+0
+ 0
+
+3
+0
+1
+0
+ 10 cov_data.d 19 0 0 0 0 0 38 dff_sb::dff_pkg_dff_sb_mem_coverage_fn 38 dff_sb::dff_pkg_dff_sb_mem_coverage_fn 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 3 LOW 20 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_0 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 4 HIGH 21 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_1 0 0 0 0 0 0 0
+ 0
+
+ 14 cov_data.reset 24 0 0 0 0 0 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_2 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_2 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 3 LOW 25 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_0 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 4 HIGH 26 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_1 0 0 0 0 0 0 0
+ 0
+
+ 10 cov_data.q 29 0 0 0 0 0 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_3 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_3 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 3 LOW 30 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_0 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 3 MID 31 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 40 dff_sb::dff_pkg_dff_sb_mem_coverage_fn_1 0 0 0 0 0 0 0
+ 0
+
+ 15 mem_coverage_cc 0 35 0 0 -1 0 0 0 0 2 0 2 -1 0 0 0
+ 0
+ 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+end_coverage_group
